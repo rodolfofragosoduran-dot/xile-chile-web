@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contáctanos | Xile Chile</title>
+  <link rel="stylesheet" href="estilos.css" />
+</head>
+<body>
+  <header class="encabezado">
+    <div class="contenedor barra-nav">
+      <a href="index.html" class="marca">
+        <img src="imagenes/logo-xile.jpeg" alt="Logotipo Xile Chile" class="logo-img" />
+        <div>
+          <strong>XILE CHILE</strong>
+          <small>El sabor artesanal que enciende tus antojos</small>
+        </div>
+      </a>
+      <nav class="menu">
+        <a href="index.html">Inicio</a>
+        <a href="nosotros.html">Nosotros</a>
+        <a href="productos.html">Productos</a>
+        <a href="contacto.html" class="activo">Contáctanos</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="seccion contenedor">
+    <h1>Contáctanos y Pedidos</h1>
+    <p>
+      Recibimos pedidos por Instagram, TikTok, Facebook, WhatsApp o en puntos autorizados, con
+      confirmación en un máximo de 30 minutos y entregas acordadas en el plantel o puntos céntricos de Acapulco.
+    </p>
+
+    <div class="grid-cards">
+      <article class="card">
+        <h2>Canales de Atención</h2>
+        <p><strong>WhatsApp:</strong> (744) 145-5173</p>
+        <p><strong>Sitio / Web:</strong> www.xilechile.com.mx</p>
+        <p><strong>Redes sociales:</strong> Instagram, TikTok y Facebook (@xilechile)</p>
+        <p><strong>Ubicación de referencia:</strong> Acapulco, Guerrero</p>
+      </article>
+
+      <article class="card">
+        <h2>Envía tu Solicitud de Pedido</h2>
+        <form class="formulario-pedido" action="#" method="post">
+          <label for="nombre">Nombre completo</label>
+          <input id="nombre" name="nombre" type="text" required placeholder="Tu nombre" />
+
+          <label for="producto">Producto o combo de interés</label>
+          <select id="producto" name="producto">
+            <option value="Mango Xile ($65 MXN)">Mango Xile — $65 MXN</option>
+            <option value="Gomi-Xile Aros ($50 MXN)">Gomi-Xile Aros — $50 MXN</option>
+            <option value="Gomi-Xile Panditas ($50 MXN)">Gomi-Xile Panditas — $50 MXN</option>
+            <option value="Piña Xile ($60 MXN)">Piña Xile — $60 MXN</option>
+            <option value="Papas Artesanales Xile ($40 MXN)">Papas Artesanales Xile — $40 MXN</option>
+            <option value="Salsa La Xilosa ($55 MXN)">Salsa "La Xilosa" — $55 MXN</option>
+            <option value="Combo Enciende tu Antojo ($125 MXN)">Combo "Enciende tu Antojo" — $125 MXN</option>
+          </select>
+
+          <label for="picor">Nivel de picor</label>
+          <select id="picor" name="picor">
+            <option value="Suave">Suave</option>
+            <option value="Medio">Medio</option>
+            <option value="Intenso">Intenso</option>
+          </select>
+
+          <label for="mensaje">Cantidad y punto de entrega</label>
+          <textarea id="mensaje" name="mensaje" rows="3" placeholder="Ej. 2 piezas, entrega en plantel o punto acordado"></textarea>
+
+          <button type="submit" class="btn btn-primario">Solicitar pedido</button>
+        </form>
+      </article>
+    </div>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor pie-contenido">
+      <p><strong>XILE CHILE</strong> — "El sabor artesanal que enciende tus antojos"</p>
+      <p>Acapulco, Guerrero | www.xilechile.com.mx | WhatsApp: (744) 145-5173</p>
+    </div>
+  </footer>
+</body>
+</html>
